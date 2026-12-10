@@ -513,3 +513,4 @@
 [2026-12-07] No SPY drawdown signal today. | Close: 728.08 | ATH: 779.09
 [2026-12-08] No SPY drawdown signal today. | Close: 721.14 | ATH: 779.09
 [2026-12-09] No SPY drawdown signal today. | Close: 724.36 | ATH: 779.09
+[2026-12-10] No SPY drawdown signal today. | Close: 724.75 | ATH: 779.09
